@@ -1,6 +1,7 @@
 # ARXM-30113: Ballisticity of 1D Excited Random Walks under (IID), ($\mathrm{POS}_1$), and (WEL) (Lean 4)
 
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234717-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4717)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990832.svg)](https://doi.org/10.5281/zenodo.24990832)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and complete affirmative resolution of **Problem 5.3** from Elena Kosygina and Martin P. W. Zerner, *Excited random walks: results, methods, open problems*, Bull. Inst. Math. Acad. Sin. (N.S.) 8(1), 2013, pp. 105–157 ([arXiv:1204.1895v2](https://arxiv.org/abs/1204.1895v2), `source/KosyginaZerner.tex` line 1157).
 
